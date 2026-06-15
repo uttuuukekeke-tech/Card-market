@@ -1,0 +1,6 @@
+{
+  "name": "Hell Market",
+  "description": "Next-generation prepaid virtual cards with instant UPI delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
